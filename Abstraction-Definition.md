@@ -2,7 +2,7 @@
 
 In Object Oriented Programming, abstraction refers to programs only providing the necessary information and hiding the complex details that go into providing the necessary information. An example of this can be shown in abstract classes.
 
-### Basic Code Example
+### Example
 ```
 #include <iostream>
 
