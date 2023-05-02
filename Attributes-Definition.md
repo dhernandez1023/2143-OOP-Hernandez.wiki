@@ -1,5 +1,7 @@
 # Attributes
-In object oriented programming, attributes refers to a classes data members. 
+In object oriented programming, attributes refers to a classes data members.
+
+### Example 
 
 This class is of a person and its attributes consist of a name, age, and height.
 
