@@ -11,7 +11,7 @@ class Square {
 public:
     // Data members
     int width;
-    int height;
+    int length;
 
     // Constructors
     Square();
@@ -21,6 +21,5 @@ public:
     // Member functions
     int getArea();
 
-    int getPerimeter();
 };
 ```
