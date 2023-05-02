@@ -9,15 +9,18 @@ using namespace std;
 // Class definition with no implementation
 class Square {
 public:
-    // Constructor
+    // Data members
+    int width;
+    int height;
+
+    // Constructors
+    Square();
+
     Square(int length, int width);
 
     // Member functions
     int getArea();
-    int getPerimeter();
 
-    // Member variables (attributes)
-    int width;
-    int height;
+    int getPerimeter();
 };
 ```
